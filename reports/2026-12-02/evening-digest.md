@@ -1,0 +1,112 @@
+# Evening AI Intelligence Digest
+
+Date: 2026-12-02
+Generated: 11:56 UTC
+Articles collected: 60
+Articles selected: 15
+
+## AI Intelligence Analysis
+
+Gemini was unavailable after three attempts. The source collection below is retained for manual review.
+
+## Source Collection
+
+### 1. Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass
+- Source: MarkTechPost
+- Published: Wed, 02 Dec 2026 08:38:21 +0000
+- Link: https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/
+- Description: <p>Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/">Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass</a> appeared first on <a href="https://www.marktechpost.com">
+
+### 2. Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response
+- Source: MarkTechPost
+- Published: Wed, 02 Dec 2026 06:54:35 +0000
+- Link: https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/
+- Description: <p>Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/">Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 3. Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding
+- Source: MarkTechPost
+- Published: Wed, 02 Dec 2026 06:25:46 +0000
+- Link: https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/
+- Description: <p>Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/">Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 4. 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked
+- Source: MarkTechPost
+- Published: Wed, 02 Dec 2026 04:34:56 +0000
+- Link: https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/
+- Description: <p>Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/">10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 5. Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder
+- Source: MarkTechPost
+- Published: Tue, 01 Dec 2026 16:09:13 +0000
+- Link: https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/
+- Description: <p>Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/">Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 6. DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway
+- Source: MarkTechPost
+- Published: Tue, 01 Dec 2026 07:23:55 +0000
+- Link: https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/
+- Description: <p>DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 7. Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code
+- Source: MarkTechPost
+- Published: Tue, 01 Dec 2026 06:15:49 +0000
+- Link: https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/
+- Description: <p>Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/">Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code</a> appeared first on <a href="https://www.marktechpost.com
+
+### 8. LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs
+- Source: MarkTechPost
+- Published: Sun, 29 Nov 2026 05:22:39 +0000
+- Link: https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/
+- Description: <p>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/">LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 9. Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token
+- Source: MarkTechPost
+- Published: Sat, 28 Nov 2026 09:45:33 +0000
+- Link: https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/
+- Description: <p>Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</a> appeared first on <a href="https://www.ma
+
+### 10. nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in
+- Source: MarkTechPost
+- Published: Fri, 27 Nov 2026 03:43:35 +0000
+- Link: https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/
+- Description: <p>nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in</p>
+<p>The post <a href="https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/">nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 11. How agents are reshaping software engineering
+- Source: AI
+- Published: Mon, 30 Nov 2026 17:00:00 +0000
+- Link: https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
+- Description: Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.
+
+### 12. We're rolling out a new model training control for Search Services History.
+- Source: AI
+- Published: Mon, 30 Nov 2026 15:00:00 +0000
+- Link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+- Description: <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.
+
+### 13. How Gemini is changing the game for Golden State's organization and fans.
+- Source: AI
+- Published: Tue, 24 Nov 2026 16:00:00 +0000
+- Link: https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/
+- Description: <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.
+
+### 14. A more tailored Google Search that’s uniquely yours
+- Source: AI
+- Published: Mon, 23 Nov 2026 17:00:00 +0000
+- Link: https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
+- Description: Google Search bar with the text "Personal Intelligence" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons
+
+### 15. Introducing Tool Retrieval in the Gemini API
+- Source: AI
+- Published: Thu, 19 Nov 2026 18:00:00 +0000
+- Link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+- Description: Gemini spark on a space background
