@@ -1,0 +1,112 @@
+# Morning AI News Intelligence
+
+Date: 2026-12-18
+Generated: 08:40 UTC
+Articles collected: 60
+Articles selected: 15
+
+## AI Intelligence Analysis
+
+Gemini was unavailable after three attempts. The source collection below is retained for manual review.
+
+## Source Collection
+
+### 1. Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models
+- Source: MarkTechPost
+- Published: Fri, 18 Dec 2026 08:24:50 +0000
+- Link: https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/
+- Description: <p>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/">Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 2. CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises
+- Source: MarkTechPost
+- Published: Fri, 18 Dec 2026 02:26:21 +0000
+- Link: https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/
+- Description: <p>CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/">CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 3. Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model
+- Source: MarkTechPost
+- Published: Thu, 17 Dec 2026 14:14:33 +0000
+- Link: https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/
+- Description: <p>Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. [&#8230;]</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/">Perplexity Releases Hydra 
+
+### 4. TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support
+- Source: MarkTechPost
+- Published: Thu, 17 Dec 2026 09:25:17 +0000
+- Link: https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/
+- Description: <p>TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/">TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 5. Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection
+- Source: MarkTechPost
+- Published: Thu, 17 Dec 2026 05:25:14 +0000
+- Link: https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/
+- Description: <p>Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/">Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</
+
+### 6. Best AI Decision Models in 2026: 10 Models Ranked and Compared
+- Source: MarkTechPost
+- Published: Thu, 17 Dec 2026 02:26:09 +0000
+- Link: https://www.marktechpost.com/2026/12/16/best-ai-decision-models/
+- Description: <p>We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/16/best-ai-decision-models/">Best AI Decision Models in 2026: 10 Models Ranked and Compared</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 7. Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA
+- Source: MarkTechPost
+- Published: Thu, 17 Dec 2026 01:08:19 +0000
+- Link: https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/
+- Description: <p>Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/">Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 8. Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs
+- Source: MarkTechPost
+- Published: Wed, 16 Dec 2026 15:27:54 +0000
+- Link: https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/
+- Description: <p>Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/">Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 9. NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents
+- Source: MarkTechPost
+- Published: Wed, 16 Dec 2026 11:04:07 +0000
+- Link: https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/
+- Description: <p>NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/">NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 10. Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens
+- Source: MarkTechPost
+- Published: Wed, 16 Dec 2026 02:12:42 +0000
+- Link: https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/
+- Description: <p>Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/">Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens</a> appeared first on <a href="https://www.marktechpost.com">MarkTechPost</a>.</p>
+
+### 11. Introducing EmbeddingGemma for Biomedicine
+- Source: AI
+- Published: Thu, 17 Dec 2026 17:00:00 +0000
+- Link: https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+- Description: EmbeddingGemma for Biomedicine
+
+### 12. Try the new Google Finance app on iOS for real-time market data and instant insights.
+- Source: AI
+- Published: Thu, 17 Dec 2026 17:00:00 +0000
+- Link: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+- Description: <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp" />The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
+
+### 13. What artists taught us about creative tools in 2026
+- Source: AI
+- Published: Thu, 17 Dec 2026 14:00:00 +0000
+- Link: https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
+- Description: Scrolling collage of various artistic works
+
+### 14. Advancing frontier cyber defense with Gemini Titanium
+- Source: AI
+- Published: Wed, 16 Dec 2026 16:00:00 +0000
+- Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- Description: Gemini Titanium logo on a metallic blue background
+
+### 15. A more helpful creative agent in Google Flow
+- Source: AI
+- Published: Tue, 15 Dec 2026 18:00:00 +0000
+- Link: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+- Description: a video showing the flow launch film
